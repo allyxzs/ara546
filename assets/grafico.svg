@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="100%" height="100%" fill="#0e1a17"/>
+<text x="60" y="32" font-family="monospace" font-size="19" fill="#ffd166">ARA 546 · energia (kWh, barras) e água (m³, linha) por mês</text>
+<line x1="60" y1="314.0" x2="770" y2="314.0" stroke="#23403a"/>
+<text x="52" y="318.0" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="end">0</text>
+<line x1="60" y1="249.0" x2="770" y2="249.0" stroke="#23403a"/>
+<text x="52" y="253.0" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="end">83</text>
+<line x1="60" y1="184.0" x2="770" y2="184.0" stroke="#23403a"/>
+<text x="52" y="188.0" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="end">166</text>
+<line x1="60" y1="119.0" x2="770" y2="119.0" stroke="#23403a"/>
+<text x="52" y="123.0" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="end">249</text>
+<line x1="60" y1="54.0" x2="770" y2="54.0" stroke="#23403a"/>
+<text x="52" y="58.0" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="end">332</text>
+<rect x="88.4" y="148.2" width="61.5" height="165.8" rx="4" fill="#ffd166"/>
+<text x="119.2" y="140.2" font-family="monospace" font-size="13" fill="#eaf4f0" text-anchor="middle">212</text>
+<text x="119.2" y="336" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="middle">07</text>
+<rect x="206.7" y="159.1" width="61.5" height="154.9" rx="4" fill="#ffd166"/>
+<text x="237.5" y="151.1" font-family="monospace" font-size="13" fill="#eaf4f0" text-anchor="middle">198</text>
+<text x="237.5" y="336" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="middle">08</text>
+<rect x="325.1" y="138.8" width="61.5" height="175.2" rx="4" fill="#ffd166"/>
+<text x="355.8" y="130.8" font-family="monospace" font-size="13" fill="#eaf4f0" text-anchor="middle">224</text>
+<text x="355.8" y="336" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="middle">09</text>
+<rect x="443.4" y="109.8" width="61.5" height="204.2" rx="4" fill="#ffd166"/>
+<text x="474.2" y="101.8" font-family="monospace" font-size="13" fill="#eaf4f0" text-anchor="middle">261</text>
+<text x="474.2" y="336" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="middle">10</text>
+<rect x="561.7" y="87.9" width="61.5" height="226.1" rx="4" fill="#ffd166"/>
+<text x="592.5" y="79.9" font-family="monospace" font-size="13" fill="#eaf4f0" text-anchor="middle">289</text>
+<text x="592.5" y="336" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="middle">11</text>
+<rect x="680.1" y="98.1" width="61.5" height="215.9" rx="4" fill="#ffd166"/>
+<text x="710.8" y="90.1" font-family="monospace" font-size="13" fill="#eaf4f0" text-anchor="middle">276</text>
+<text x="710.8" y="336" font-family="monospace" font-size="12" fill="#8fb8ad" text-anchor="middle">12</text>
+<polyline points="119.2,133.1 237.5,142.8 355.8,118.6 474.2,97.6 592.5,87.9 710.8,102.4" fill="none" stroke="#4cc9f0" stroke-width="3"/>
+<circle cx="119.2" cy="133.1" r="4" fill="#4cc9f0"/>
+<circle cx="237.5" cy="142.8" r="4" fill="#4cc9f0"/>
+<circle cx="355.8" cy="118.6" r="4" fill="#4cc9f0"/>
+<circle cx="474.2" cy="97.6" r="4" fill="#4cc9f0"/>
+<circle cx="592.5" cy="87.9" r="4" fill="#4cc9f0"/>
+<circle cx="710.8" cy="102.4" r="4" fill="#4cc9f0"/>
+</svg>
